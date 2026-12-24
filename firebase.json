@@ -1,4 +1,8 @@
 {
   "firestore": { "rules": "firestore.rules" },
-  "hosting": { "public": "public", "ignore": ["**/.*"] }
+  "hosting": {
+    "site": "swanwira",
+    "public": "public",
+    "ignore": ["**/.*"]
+  }
 }
